@@ -2,7 +2,7 @@
 
 Free Real Estate Investment Management playbook skill: give it to Meta Muse,
 Grok Bot or Claude Code and your agent builds it for you: Property, Market,
-Investment Vehicle, Investor, and more.
+Investor Commitment, Investment Vehicle, and more.
 
 Run your real estate funds end to end: track every deal and property, manage
 investors and their commitments, and handle distributions. Your agent builds
@@ -15,22 +15,25 @@ records, rules and permissions are yours.
 ## What you get
 
 A working Real Estate Investment Management module. The common setup
-includes Property portfolio, Funds and investment vehicles, Investor
-records, Investor commitments, Investor documents, Distributions, Deal
-pipeline, Investing accounts, Property loans, Property performance, Investor
-contacts and advisors, Investor updates.
+includes Property portfolio, Investor commitments, Investor distributions,
+Investor records, Property loans, Acquisition pipeline, Due diligence
+tracking, Property budgets, Property operating results, Property valuations,
+Capital raising, Investment committee approvals, Capital calls, Property
+sales.
 
-Common setup entities: Property, Market, Investment Vehicle, Investor,
-Contact, Investor Commitment, Investor Document, Distribution, Distribution
-Payment, Investor Bank Account, Deal, Company, Investing Account, Loan,
-Property Operating Result, Income and Expense Category, Investor Contact,
-Investor Update.
+Common setup entities: Property, Market, Investor Commitment, Investment
+Vehicle, Investor, Distribution Payment, Investor Distribution, Investor
+Bank Account, Contact, Loan, Company, Acquisition Deal, Due Diligence Item,
+Property Budget, Property Budget Line, Income and Expense Category, Property
+Operating Result, Property Valuation, Investment Offering, Investor
+Interest, Investment Approval, Capital Call, Capital Contribution, Property
+Sale.
 
-Also available in the questionnaire: Investor portal, requires a sign-in
-website for people outside the firm, where investors see only their own
-investments; Fundraising; Capital calls; Distribution waterfalls; Investor
-interactions; Investor mailings; Investor subscriptions; Property
-valuations; Key deal dates.
+Also available in the questionnaire: Investor document delivery, requires an
+investor portal where outside investors sign in and open only their own
+documents; Distribution waterfalls; Investor subscriptions; Capital
+projects; Investor interactions; Investor verification; Underwriting
+scenarios.
 
 We recommend a short questionnaire first, so the setup fits your
 company. Or your agent can implement the common setup. If a module
