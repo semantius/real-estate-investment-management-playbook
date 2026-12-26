@@ -1,8 +1,8 @@
 # Real Estate Investment Management Playbook
 
 Free Real Estate Investment Management playbook skill: give it to Meta Muse,
-Grok Bot or Claude Code and your agent builds it for you: Investment,
-Property, Investor, Contact, and more.
+Grok Bot or Claude Code and your agent builds it for you: Property, Market,
+Investment Vehicle, Investor, and more.
 
 Run your real estate funds end to end: track every deal and property, manage
 investors and their commitments, and handle distributions. Your agent builds
@@ -15,20 +15,22 @@ records, rules and permissions are yours.
 ## What you get
 
 A working Real Estate Investment Management module. The common setup
-includes Properties and investments, Investor records, Commitments and
-contributions, Distributions, Loans, Property-holding companies, Funds, Deal
-pipeline, Property operating results, Property valuations, Property budgets,
-Investment approvals.
+includes Property portfolio, Funds and investment vehicles, Investor
+records, Investor commitments, Investor documents, Distributions, Deal
+pipeline, Investing accounts, Property loans, Property performance, Investor
+contacts and advisors, Investor updates.
 
-Common setup entities: Investment, Property, Investor, Contact, Capital
-Contribution, Commitment, Distribution, Distribution Payment, Loan, Company,
-Legal Entity, Fund, Deal, Operating Statement Line, Income and Expense
-Category, Operating Statement, Property Valuation, Property Budget, Property
-Budget Line, Investment Approval.
+Common setup entities: Property, Market, Investment Vehicle, Investor,
+Contact, Investor Commitment, Investor Document, Distribution, Distribution
+Payment, Investor Bank Account, Deal, Company, Investing Account, Loan,
+Property Operating Result, Income and Expense Category, Investor Contact,
+Investor Update.
 
-Also available in the questionnaire: Investing accounts, Investor tax
-documents, Capital calls, Fundraising, Due diligence, Joint venture
-partners, Rent roll, Loan covenants.
+Also available in the questionnaire: Investor portal, requires a sign-in
+website for people outside the firm, where investors see only their own
+investments; Fundraising; Capital calls; Distribution waterfalls; Investor
+interactions; Investor mailings; Investor subscriptions; Property
+valuations; Key deal dates.
 
 We recommend a short questionnaire first, so the setup fits your
 company. Or your agent can implement the common setup. If a module

@@ -20,7 +20,7 @@ import { spawnSync } from "node:child_process";
 
 const MODULE_NAME = "Real Estate Investment Management";
 const MODULE_SLUG = "real-estate-investment-management";
-const KEY_ENTITIES: string[] = ["Investment","Property","Investor","Contact","Capital Contribution","Commitment","Distribution","Distribution Payment","Loan","Company","Legal Entity","Fund","Deal","Operating Statement Line","Income and Expense Category","Operating Statement","Property Valuation","Property Budget","Property Budget Line","Investment Approval","Investor Account","Investor Tax Document","Capital Call","Capital Call Item","Indication of Interest","Offering","Due Diligence Item","Joint Venture Interest","Lease","Tenant","Unit","Covenant Test","Loan Covenant"];
+const KEY_ENTITIES: string[] = ["Property","Market","Investment Vehicle","Investor","Contact","Investor Commitment","Investor Document","Distribution","Distribution Payment","Investor Bank Account","Investor Portal Access","Deal","Company","Investing Account","Loan","Property Operating Result","Income and Expense Category","Investor Contact","Investor Update","Investor Interest","Offering","Capital Call","Capital Contribution","Waterfall","Waterfall Tier","Investor Interaction","Investor Mailing","Mailing Recipient","Subscription","Property Valuation","Deal Key Date"];
 
 type Module = { id: number; module_name: string; module_slug: string };
 type Entity = {
